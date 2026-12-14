@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "CapRover Redeploy",
-  "description": "Redeploy a CapRover app directly from an image in Version History.",
-  "version": "1.0.0",
+  "description": "Redeploy a CapRover app directly from an image in Deployment history.",
+  "version": "1.1.0",
   "content_scripts": [
     {
       "matches": [
